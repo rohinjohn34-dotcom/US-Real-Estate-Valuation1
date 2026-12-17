@@ -9,11 +9,12 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 
-FRONTEND_DIST = BASE_DIR / "dist"
+BASE_DIR = Path(__file__).resolve().parent.parent
 
-MODEL_DIR = BASE_DIR
-DATA_FILE = BASE_DIR / "residential_sales.csv"
-ZIP_FILE = BASE_DIR / "residential_sales.zip"
+FRONTEND_DIST = BASE_DIR / "frontend" / "dist"
+MODEL_DIR = BASE_DIR / "models"
+DATA_FILE = BASE_DIR / "data" / "residential_sales.csv"
+ZIP_FILE = BASE_DIR / "data" / "residential_sales.zip"
 
 app = Flask(
     __name__,
